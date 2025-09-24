@@ -4,17 +4,14 @@ const resources = [
   {
     id: "1",
     title: "Math Guide",
-    description: "Helpful formulas and practice problems.",
   },
   {
     id: "2",
     title: "Science Notes",
-    description: "Key concepts for biology and chemistry.",
   },
   {
     id: "3",
-    title: "History Timeline",
-    description: "Important dates and events for study.",
+    title: "technology assistance",
   },
 ];
 

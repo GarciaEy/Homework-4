@@ -79,7 +79,7 @@ export default function App() {
     <NavigationContainer>
       <Stack.Navigator>
         <Stack.Screen
-          name="MainTabs"
+          name="Resources"
           component={TabNavigator}
           options={{ headerShown: false }}
         />
